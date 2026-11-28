@@ -1,0 +1,49 @@
+
+==================================================
+              LINUX ADMIN TOOLKIT
+               SYSTEM HEALTH REPORT
+==================================================
+
+REPORT INFORMATION
+--------------------------------------------------
+Generated At       : 2026-11-25 22:13:21
+
+SYSTEM INFORMATION
+--------------------------------------------------
+Operating System   : Windows
+OS Version         : 11
+Hostname           : LOQ
+
+CPU INFORMATION
+--------------------------------------------------
+CPU Usage          : 9.0%
+CPU Threshold      : 80%
+
+MEMORY INFORMATION
+--------------------------------------------------
+Total RAM          : 15.71 GB
+Used RAM           : 12.04 GB
+Available RAM      : 3.67 GB
+Memory Usage       : 76.6%
+Memory Threshold  : 85%
+
+DISK INFORMATION
+--------------------------------------------------
+Disk Path          : C:\
+Total Disk         : 474.72 GB
+Used Disk          : 250.18 GB
+Free Disk          : 224.54 GB
+Disk Usage         : 52.7%
+Disk Threshold     : 80%
+
+SYSTEM UPTIME
+--------------------------------------------------
+Uptime             : 55.47 Hours
+
+OVERALL SYSTEM HEALTH
+--------------------------------------------------
+Health Status      : HEALTHY
+
+==================================================
+                 END OF REPORT
+==================================================
